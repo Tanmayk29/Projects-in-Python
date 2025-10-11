@@ -1,0 +1,1 @@
+music={"tum":"https://youtu.be/mt9xg0mmt28","pal":"https://youtu.be/KkIxm6TQdzU?si=1tALKXJOAGWpIgBu"}
