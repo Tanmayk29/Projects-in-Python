@@ -6,7 +6,7 @@ import requests
 
 
 engine = pyttsx3.init()
-newsapikey="907eae8ad844433bbb60e5f032d3cabb"
+newsapikey="Use Your API Key Here"
 
 
 def speak(text):
